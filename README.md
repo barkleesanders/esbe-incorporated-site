@@ -185,3 +185,23 @@ AI-READABLE marker test (the live bundle line is built from the laptop
 TS source and carries no marker block) and the ads.js event-pattern
 test (ads.js dispatches via a `gaEvent` variable; the literal regexes
 predate that refactor).
+
+## 2026-12-03 — Organization JSON-LD: sameAs holds identity pages, canonical @id
+
+The NGO block's `sameAs` held one entry, the IRS determination-letter PDF.
+`sameAs` is for profile/registry pages of the entity, not documents.
+`patch_sameas.py` (assertion-guarded, refuses to run twice) replaces it on
+the eight pages that carried it with the three registry pages keyed to EIN
+87-1218291 (ProPublica Nonprofit Explorer, Candid, Every.org — each checked
+2026-12-03), and gives all ten NGO blocks the canonical `@id`
+`https://esbeincorporated.org/#organization` plus `legalName`. Sister sites
+reference ESBE Incorporated by that `@id`. `taxID` was already present. The
+determination letter remains a visible link on each page. Pinned by
+`tests/org-schema.test.mjs`.
+
+This is entity-disambiguation hygiene; it carries no ranking or
+rich-result claim. No ESBE Incorporated LinkedIn company page was found
+(2026-12-03), so none is listed. Built on the live baseline: the deployed
+`index.js` (version 31a2f24f, sha256 6a2a4a73...) was downloaded and
+verified byte-identical to the repo tip before patching. Rollback: redeploy
+version `31a2f24f-48f7-4eb3-ac0c-a663e66cbfa7` at 100%.
