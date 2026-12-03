@@ -3179,8 +3179,8 @@ app.get(
     <title>ESBE Incorporated | Veteran support and public-interest work</title>
     <meta name="ai-summary" content="ESBE Incorporated is a 501(c)(3) nonprofit (EIN 87-1218291) advancing veteran support \u2014 through its AIVA Claims program, which helps veterans prepare VA disability claims for free \u2014 and public-interest access to government-facing services." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/index.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","address":{"@type":"PostalAddress","streetAddress":"1070 Bridgeview Way, Apt 1010","addressLocality":"San Francisco","addressRegion":"CA","postalCode":"94158","addressCountry":"US"},"contactPoint":[{"@type":"ContactPoint","contactType":"public inquiries and governance requests","email":"help@esbeincorporated.org","url":"https://esbeincorporated.org/#contact"}],"sameAs":["${determinationLetter}"]}<\/script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","publisher":{"@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/"}}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","address":{"@type":"PostalAddress","streetAddress":"1070 Bridgeview Way, Apt 1010","addressLocality":"San Francisco","addressRegion":"CA","postalCode":"94158","addressCountry":"US"},"contactPoint":[{"@type":"ContactPoint","contactType":"public inquiries and governance requests","email":"help@esbeincorporated.org","url":"https://esbeincorporated.org/#contact"}],"sameAs":["https://projects.propublica.org/nonprofits/organizations/871218291","https://app.candid.org/profile/16614286/esbe-incorporated/","https://www.every.org/esbe-incorporated"]}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","publisher":{"@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","url":"https://esbeincorporated.org/"}}<\/script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -3303,7 +3303,7 @@ app.get(
     <title>Donate to Support Free VA Claims Help for Veterans | ESBE</title>
     <meta name="ai-summary" content="Donate to ESBE Incorporated, a 501(c)(3) nonprofit. Your gift funds free VA claims help for veterans through AIVA Claims." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/donate.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["${determinationLetter}"]}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["https://projects.propublica.org/nonprofits/organizations/871218291","https://app.candid.org/profile/16614286/esbe-incorporated/","https://www.every.org/esbe-incorporated"]}<\/script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://esbeincorporated.org/"},{"@type":"ListItem","position":2,"name":"Donate","item":"https://esbeincorporated.org/donate"}]}<\/script>
   </head>
   <body>
@@ -3403,7 +3403,7 @@ app.get(
     <title>How to File a VA Disability Claim | ESBE Incorporated</title>
     <meta name="ai-summary" content="A plain-language guide to filing a VA disability claim: who can file, how to protect your effective date, the evidence VA looks for, how to file VA Form 21-526EZ, what happens at the C&P exam, and what to do after a decision \u2014 with free preparation help from AIVA Claims." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/va-claim-guide.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["${determinationLetter}"]}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["https://projects.propublica.org/nonprofits/organizations/871218291","https://app.candid.org/profile/16614286/esbe-incorporated/","https://www.every.org/esbe-incorporated"]}<\/script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://esbeincorporated.org/"},{"@type":"ListItem","position":2,"name":"VA Claim Guide","item":"https://esbeincorporated.org/va-claim-guide"}]}<\/script>
   </head>
   <body>
@@ -3538,7 +3538,7 @@ app.get(
     <title>Nexus Letters for VA Disability Claims | ESBE Incorporated</title>
     <meta name="ai-summary" content="What a nexus letter is, when a VA disability claim needs one, what makes a medical nexus opinion credible, and how AIVA Claims \u2014 a program of ESBE Incorporated \u2014 helps veterans organize the records behind one, for free." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/nexus-letter.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["${determinationLetter}"]}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["https://projects.propublica.org/nonprofits/organizations/871218291","https://app.candid.org/profile/16614286/esbe-incorporated/","https://www.every.org/esbe-incorporated"]}<\/script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://esbeincorporated.org/"},{"@type":"ListItem","position":2,"name":"Nexus Letters","item":"https://esbeincorporated.org/nexus-letter"}]}<\/script>
   </head>
   <body>
@@ -3661,7 +3661,7 @@ app.get(
     <title>About | ESBE Incorporated</title>
     <meta name="ai-summary" content="About ESBE Incorporated, a 501(c)(3) nonprofit organization based in San Francisco, California: who we are, what we do, and the organization details behind esbeincorporated.org." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/about.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["${determinationLetter}"]}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["https://projects.propublica.org/nonprofits/organizations/871218291","https://app.candid.org/profile/16614286/esbe-incorporated/","https://www.every.org/esbe-incorporated"]}<\/script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://esbeincorporated.org/"},{"@type":"ListItem","position":2,"name":"About","item":"https://esbeincorporated.org/about"}]}<\/script>
   </head>
   <body>
@@ -3767,7 +3767,7 @@ app.get(
     <title>Programs & Services | ESBE Incorporated</title>
     <meta name="ai-summary" content="ESBE Incorporated's programs and services: AIVA Claims, free donor-funded help preparing VA disability claims; public-interest services; and independent civic projects." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/programs.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["${determinationLetter}"]}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["https://projects.propublica.org/nonprofits/organizations/871218291","https://app.candid.org/profile/16614286/esbe-incorporated/","https://www.every.org/esbe-incorporated"]}<\/script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://esbeincorporated.org/"},{"@type":"ListItem","position":2,"name":"Programs","item":"https://esbeincorporated.org/programs"}]}<\/script>
   </head>
   <body>
@@ -3884,7 +3884,7 @@ app.get(
     <title>Contact | ESBE Incorporated</title>
     <meta name="ai-summary" content="Contact ESBE Incorporated: email, phone, and the registered mailing address for public inquiries, governance requests, and nonprofit correspondence." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/contact.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["${determinationLetter}"]}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["https://projects.propublica.org/nonprofits/organizations/871218291","https://app.candid.org/profile/16614286/esbe-incorporated/","https://www.every.org/esbe-incorporated"]}<\/script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://esbeincorporated.org/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://esbeincorporated.org/contact"}]}<\/script>
   </head>
   <body>
@@ -3968,7 +3968,7 @@ app.get(
     <title>Treasure Island Community Work | ESBE Incorporated</title>
     <meta name="ai-summary" content="ESBE Incorporated's community work on Treasure Island: public documentation of power outages and plain-language paths to official reporting channels for residents." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/community.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["${determinationLetter}"]}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org","sameAs":["https://projects.propublica.org/nonprofits/organizations/871218291","https://app.candid.org/profile/16614286/esbe-incorporated/","https://www.every.org/esbe-incorporated"]}<\/script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://esbeincorporated.org/"},{"@type":"ListItem","position":2,"name":"Community","item":"https://esbeincorporated.org/community"}]}<\/script>
   </head>
   <body>
@@ -4069,7 +4069,7 @@ app.get(
     <title>Privacy Policy | ESBE Incorporated</title>
     <meta name="ai-summary" content="Privacy policy for esbeincorporated.org and its public read-only MCP server: what is collected (standard request logs, Google Analytics), what is not (accounts, payment data), and who processes it." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/privacy.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org"}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org"}<\/script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -4144,7 +4144,7 @@ app.get(
     <title>Terms of Use | ESBE Incorporated</title>
     <meta name="ai-summary" content="Terms of use for esbeincorporated.org and its public read-only MCP server: content as-is and no professional advice, donations via Every.org, MCP acceptable use, liability, California law." />
     <link rel="alternate" type="text/markdown" href="https://esbeincorporated.org/terms.md" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org"}<\/script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://esbeincorporated.org/#organization","name":"ESBE Incorporated","legalName":"ESBE Incorporated","url":"https://esbeincorporated.org/","taxID":"87-1218291","email":"help@esbeincorporated.org"}<\/script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
