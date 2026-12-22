@@ -1,6 +1,7 @@
 {
   "$schema": "../node_modules/wrangler/config-schema.json",
   "name": "esbe-mcp",
+  "logpush": true,
   "main": "worker.ts",
   // Same date as AIVA's muse-connector: proven with the pinned wrangler /
   // workerd line this repo installs. Bump together with wrangler.

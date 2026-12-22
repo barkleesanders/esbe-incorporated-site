@@ -1,5 +1,6 @@
 {
   "name": "esbe-incorporated-site",
+  "logpush": true,
   "main": "index.js",
   "compatibility_date": "2026-09-22",
   "workers_dev": false,
