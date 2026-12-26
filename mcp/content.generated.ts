@@ -1104,35 +1104,35 @@ export const PAGES: PageEntry[] = [
         "links": [
           {
             "text": "Sleep apnea VA rating, including CPAP",
-            "url": "https://esbeincorporated.org/va-rating/sleep-apnea"
+            "url": "https://esbeincorporated.org/conditions/sleep-apnea"
           },
           {
             "text": "Tinnitus and hearing loss VA ratings",
-            "url": "https://esbeincorporated.org/va-rating/tinnitus-hearing-loss"
+            "url": "https://esbeincorporated.org/conditions/tinnitus"
           },
           {
             "text": "Migraine VA rating",
-            "url": "https://esbeincorporated.org/va-rating/migraine"
+            "url": "https://esbeincorporated.org/conditions/migraines"
           },
           {
             "text": "PTSD VA rating criteria",
-            "url": "https://esbeincorporated.org/va-rating/ptsd"
+            "url": "https://esbeincorporated.org/conditions/ptsd"
           },
           {
             "text": "GERD VA rating",
-            "url": "https://esbeincorporated.org/va-rating/gerd"
+            "url": "https://esbeincorporated.org/conditions/gerd"
           },
           {
             "text": "Hypertension VA rating",
-            "url": "https://esbeincorporated.org/va-rating/hypertension"
+            "url": "https://esbeincorporated.org/conditions/hypertension"
           },
           {
             "text": "Irritable bowel syndrome (IBS) VA rating",
-            "url": "https://esbeincorporated.org/va-rating/ibs"
+            "url": "https://esbeincorporated.org/conditions/ibs"
           },
           {
             "text": "Sinusitis and rhinitis VA ratings",
-            "url": "https://esbeincorporated.org/va-rating/sinusitis-rhinitis"
+            "url": "https://esbeincorporated.org/conditions/sinusitis"
           }
         ]
       },
@@ -1553,7 +1553,7 @@ export const PAGES: PageEntry[] = [
     ]
   },
   {
-    "path": "/va-rating/sleep-apnea",
+    "path": "/conditions/sleep-apnea",
     "title": "Sleep Apnea VA Rating (0, 30, 50, 100%) and CPAP | ESBE",
     "h1": "Sleep apnea VA rating, including CPAP",
     "description": "The VA rating criteria for sleep apnea (diagnostic code 6847): 0, 30, 50 and 100 percent, where CPAP fits, the 2027 monthly rates, and the records that speak to each level.",
@@ -1631,7 +1631,7 @@ export const PAGES: PageEntry[] = [
         "heading": "A rating comes after service connection.",
         "paragraphs": [
           "VA rates a condition only once it is service connected. For a direct claim VA generally looks for a current condition, an event, injury or illness during service, and a link between the two. A condition can also be service connected as secondary: caused by, or made worse beyond its natural progress by, a condition that is already service connected. For aggravation, VA needs medical evidence of the baseline severity.",
-          "Sleep apnea is not on VA's published list of burn pit and toxic exposure presumptive conditions (read December 26, 2026), so claims usually rest on direct or secondary service connection."
+          "Sleep apnea is not on VA's published list of burn pit and toxic exposure presumptive conditions (read December 26, 2026), so a claim generally needs direct or secondary service connection."
         ],
         "links": [
           {
@@ -1679,7 +1679,7 @@ export const PAGES: PageEntry[] = [
         ]
       }
     ],
-    "mdPath": "/va-rating/sleep-apnea.md",
+    "mdPath": "/conditions/sleep-apnea.md",
     "aiSummary": "The VA rating criteria for sleep apnea (diagnostic code 6847): 0, 30, 50 and 100 percent, where CPAP fits, the 2027 monthly rates, and the records that speak to each level.",
     "lastUpdated": "2026-12-26",
     "related": [
@@ -1702,7 +1702,7 @@ export const PAGES: PageEntry[] = [
     ]
   },
   {
-    "path": "/va-rating/tinnitus-hearing-loss",
+    "path": "/conditions/tinnitus",
     "title": "Tinnitus and Hearing Loss VA Rating | ESBE",
     "h1": "Tinnitus and hearing loss VA ratings",
     "description": "How VA rates recurrent tinnitus (10 percent, diagnostic code 6260) and hearing loss (audiology tables in 38 CFR 4.85), with 2027 monthly rates and exam rules.",
@@ -1769,7 +1769,7 @@ export const PAGES: PageEntry[] = [
         "paragraphs": [
           "For VA purposes a hearing exam is done by a state-licensed audiologist, without hearing aids, and includes a puretone test and the Maryland CNC speech discrimination test.",
           "The puretone threshold average is the thresholds at 1000, 2000, 3000 and 4000 Hertz added together and divided by four. That average and the speech score give each ear a Roman numeral from I to XI (Table VI, or Table VIa when the speech test is not appropriate), and Table VII turns the two numerals into a percentage. Exceptional patterns have their own rule.",
-          "Separately, impaired hearing counts as a disability for VA only when a threshold at 500, 1000, 2000, 3000 or 4000 Hertz is 40 decibels or greater, at least three of those frequencies are 26 decibels or greater, or the Maryland CNC score is below 94 percent. A service-connected hearing loss can still be rated 0 percent."
+          "Separately, impaired hearing counts as a disability for VA only when at least one of these is true: a threshold at 500, 1000, 2000, 3000 or 4000 Hertz is 40 decibels or greater; thresholds for at least three of those frequencies are 26 decibels or greater; or the Maryland CNC score is below 94 percent. A service-connected hearing loss can still be rated 0 percent."
         ],
         "links": [
           {
@@ -1839,7 +1839,7 @@ export const PAGES: PageEntry[] = [
         ]
       }
     ],
-    "mdPath": "/va-rating/tinnitus-hearing-loss.md",
+    "mdPath": "/conditions/tinnitus.md",
     "aiSummary": "How VA rates recurrent tinnitus (10 percent, diagnostic code 6260) and hearing loss (audiology tables in 38 CFR 4.85), with 2027 monthly rates and exam rules.",
     "lastUpdated": "2026-12-26",
     "related": [
@@ -1862,7 +1862,7 @@ export const PAGES: PageEntry[] = [
     ]
   },
   {
-    "path": "/va-rating/migraine",
+    "path": "/conditions/migraines",
     "title": "Migraine VA Rating (0, 10, 30, 50%) | ESBE",
     "h1": "Migraine VA rating",
     "description": "The VA rating criteria for migraine (diagnostic code 8100): 0, 10, 30 and 50 percent, what frequency has to do with it, 2027 monthly rates and useful records.",
@@ -1987,7 +1987,7 @@ export const PAGES: PageEntry[] = [
         ]
       }
     ],
-    "mdPath": "/va-rating/migraine.md",
+    "mdPath": "/conditions/migraines.md",
     "aiSummary": "The VA rating criteria for migraine (diagnostic code 8100): 0, 10, 30 and 50 percent, what frequency has to do with it, 2027 monthly rates and useful records.",
     "lastUpdated": "2026-12-26",
     "related": [
@@ -2010,7 +2010,7 @@ export const PAGES: PageEntry[] = [
     ]
   },
   {
-    "path": "/va-rating/ptsd",
+    "path": "/conditions/ptsd",
     "title": "PTSD VA Rating Criteria (0 to 100%) | ESBE",
     "h1": "PTSD VA rating criteria",
     "description": "How VA rates PTSD under the General Rating Formula for Mental Disorders: 0, 10, 30, 50, 70 and 100 percent, the stressor rules in 38 CFR 3.304(f), and 2027 monthly rates.",
@@ -2166,7 +2166,7 @@ export const PAGES: PageEntry[] = [
         ]
       }
     ],
-    "mdPath": "/va-rating/ptsd.md",
+    "mdPath": "/conditions/ptsd.md",
     "aiSummary": "How VA rates PTSD under the General Rating Formula for Mental Disorders: 0, 10, 30, 50, 70 and 100 percent, the stressor rules in 38 CFR 3.304(f), and 2027 monthly rates.",
     "lastUpdated": "2026-12-26",
     "related": [
@@ -2189,7 +2189,7 @@ export const PAGES: PageEntry[] = [
     ]
   },
   {
-    "path": "/va-rating/gerd",
+    "path": "/conditions/gerd",
     "title": "GERD VA Rating: Diagnostic Code 7206 | ESBE",
     "h1": "GERD VA rating",
     "description": "The current VA rating criteria for gastroesophageal reflux disease (diagnostic code 7206, added May 19, 2024): 0 to 80 percent, the documentation required, and 2027 monthly rates.",
@@ -2324,7 +2324,7 @@ export const PAGES: PageEntry[] = [
         ]
       }
     ],
-    "mdPath": "/va-rating/gerd.md",
+    "mdPath": "/conditions/gerd.md",
     "aiSummary": "The current VA rating criteria for gastroesophageal reflux disease (diagnostic code 7206, added May 19, 2024): 0 to 80 percent, the documentation required, and 2027 monthly rates.",
     "lastUpdated": "2026-12-26",
     "related": [
@@ -2347,7 +2347,7 @@ export const PAGES: PageEntry[] = [
     ]
   },
   {
-    "path": "/va-rating/hypertension",
+    "path": "/conditions/hypertension",
     "title": "Hypertension (High Blood Pressure) VA Rating | ESBE",
     "h1": "Hypertension VA rating",
     "description": "The VA rating criteria for hypertension (diagnostic code 7101): 10, 20, 40 and 60 percent, the blood pressure reading rule, Agent Orange and one-year presumptions, and 2027 rates.",
@@ -2488,7 +2488,7 @@ export const PAGES: PageEntry[] = [
         ]
       }
     ],
-    "mdPath": "/va-rating/hypertension.md",
+    "mdPath": "/conditions/hypertension.md",
     "aiSummary": "The VA rating criteria for hypertension (diagnostic code 7101): 10, 20, 40 and 60 percent, the blood pressure reading rule, Agent Orange and one-year presumptions, and 2027 rates.",
     "lastUpdated": "2026-12-26",
     "related": [
@@ -2511,7 +2511,7 @@ export const PAGES: PageEntry[] = [
     ]
   },
   {
-    "path": "/va-rating/ibs",
+    "path": "/conditions/ibs",
     "title": "IBS VA Rating (10, 20, 30%): Code 7319 | ESBE",
     "h1": "Irritable bowel syndrome (IBS) VA rating",
     "description": "The current VA rating criteria for irritable bowel syndrome (diagnostic code 7319): 10, 20 and 30 percent based on how often abdominal pain occurs, plus the Gulf War rule and 2027 rates.",
@@ -2637,7 +2637,7 @@ export const PAGES: PageEntry[] = [
         ]
       }
     ],
-    "mdPath": "/va-rating/ibs.md",
+    "mdPath": "/conditions/ibs.md",
     "aiSummary": "The current VA rating criteria for irritable bowel syndrome (diagnostic code 7319): 10, 20 and 30 percent based on how often abdominal pain occurs, plus the Gulf War rule and 2027 rates.",
     "lastUpdated": "2026-12-26",
     "related": [
@@ -2660,7 +2660,7 @@ export const PAGES: PageEntry[] = [
     ]
   },
   {
-    "path": "/va-rating/sinusitis-rhinitis",
+    "path": "/conditions/sinusitis",
     "title": "Sinusitis and Rhinitis VA Rating | ESBE",
     "h1": "Sinusitis and rhinitis VA ratings",
     "description": "VA rating criteria for chronic sinusitis (diagnostic codes 6510 to 6514) and allergic rhinitis (6522), the burn pit and particulate matter presumption, and 2027 monthly rates.",
@@ -2821,7 +2821,7 @@ export const PAGES: PageEntry[] = [
         ]
       }
     ],
-    "mdPath": "/va-rating/sinusitis-rhinitis.md",
+    "mdPath": "/conditions/sinusitis.md",
     "aiSummary": "VA rating criteria for chronic sinusitis (diagnostic codes 6510 to 6514) and allergic rhinitis (6522), the burn pit and particulate matter presumption, and 2027 monthly rates.",
     "lastUpdated": "2026-12-26",
     "related": [
@@ -2885,7 +2885,7 @@ export const PAGES: PageEntry[] = [
           "Two or more, with at least one rated 40 percent or more and a combined rating of 70 percent or more."
         ],
         "after": [
-          "For the 60 percent or 40 percent test, some groups count as one disability: both arms or both legs including the bilateral factor, disabilities from a common cause or single accident, disabilities of one body system, multiple injuries incurred in action, and multiple disabilities incurred as a prisoner of war.",
+          "For the 60 percent or 40 percent test, some groups count as one disability: disabilities of one or both arms, or of one or both legs, including the bilateral factor, disabilities from a common cause or single accident, disabilities of one body system, multiple injuries incurred in action, and multiple disabilities incurred as a prisoner of war.",
           "Veterans who are unemployable but do not meet these percentages are to be referred for extra-schedular consideration under 38 CFR 4.16(b). Meeting a threshold does not by itself grant TDIU."
         ],
         "links": [
@@ -3021,7 +3021,7 @@ export const PAGES: PageEntry[] = [
           },
           {
             "text": "Sinusitis and rhinitis rating criteria",
-            "url": "https://esbeincorporated.org/va-rating/sinusitis-rhinitis"
+            "url": "https://esbeincorporated.org/conditions/sinusitis"
           }
         ]
       },
@@ -3084,7 +3084,7 @@ export const PAGES: PageEntry[] = [
           },
           {
             "text": "Hypertension rating criteria",
-            "url": "https://esbeincorporated.org/va-rating/hypertension"
+            "url": "https://esbeincorporated.org/conditions/hypertension"
           }
         ]
       },
@@ -3194,37 +3194,37 @@ export const PAGES: PageEntry[] = [
             [
               "Sleep apnea",
               "Sleep Apnea",
-              "/va-rating/sleep-apnea"
+              "/conditions/sleep-apnea"
             ],
             [
               "Migraine",
               "Headaches (including Migraines)",
-              "/va-rating/migraine"
+              "/conditions/migraines"
             ],
             [
               "GERD",
               "Esophageal Disorders",
-              "/va-rating/gerd"
+              "/conditions/gerd"
             ],
             [
               "High blood pressure",
               "Hypertension",
-              "/va-rating/hypertension"
+              "/conditions/hypertension"
             ],
             [
               "IBS",
               "Intestinal Conditions",
-              "/va-rating/ibs"
+              "/conditions/ibs"
             ],
             [
               "Sinusitis, rhinitis",
               "Sinusitis, Rhinitis and Other Conditions of the Nose, Throat, Larynx and Pharynx",
-              "/va-rating/sinusitis-rhinitis"
+              "/conditions/sinusitis"
             ],
             [
               "Mental health, PTSD review",
               "Mental Disorders; PTSD Review",
-              "/va-rating/ptsd"
+              "/conditions/ptsd"
             ],
             [
               "Back and neck",

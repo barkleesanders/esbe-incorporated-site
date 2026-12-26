@@ -81,7 +81,7 @@ const source = (section, about) => ({ links: [CFR(section, about)] });
 
 function condition({ slug, name, title, h1, description, ratingHeading, intro, table, noteKeys, ratingText = [], section, about, serviceExtra, evidenceBullets, dbq, extra = [] }) {
   return {
-    path: `/va-rating/${slug}`,
+    path: `/conditions/${slug}`,
     title,
     h1,
     description,
@@ -125,7 +125,7 @@ const CONDITIONS = [
     section: "4.97",
     about: "respiratory system ratings",
     serviceExtra: [
-      `Sleep apnea is not on VA's published list of burn pit and toxic exposure presumptive conditions (read ${READ}), so claims usually rest on direct or secondary service connection.`,
+      `Sleep apnea is not on VA's published list of burn pit and toxic exposure presumptive conditions (read ${READ}), so a claim generally needs direct or secondary service connection.`,
     ],
     evidenceBullets: [
       "A sleep study report documenting the sleep disorder breathing",
@@ -135,7 +135,7 @@ const CONDITIONS = [
     dbq: "Sleep Apnea",
   }),
   condition({
-    slug: "tinnitus-hearing-loss",
+    slug: "tinnitus",
     name: "Tinnitus and hearing loss",
     title: "Tinnitus and Hearing Loss VA Rating | ESBE",
     h1: "Tinnitus and hearing loss VA ratings",
@@ -155,7 +155,7 @@ const CONDITIONS = [
         paragraphs: [
           "For VA purposes a hearing exam is done by a state-licensed audiologist, without hearing aids, and includes a puretone test and the Maryland CNC speech discrimination test.",
           "The puretone threshold average is the thresholds at 1000, 2000, 3000 and 4000 Hertz added together and divided by four. That average and the speech score give each ear a Roman numeral from I to XI (Table VI, or Table VIa when the speech test is not appropriate), and Table VII turns the two numerals into a percentage. Exceptional patterns have their own rule.",
-          "Separately, impaired hearing counts as a disability for VA only when a threshold at 500, 1000, 2000, 3000 or 4000 Hertz is 40 decibels or greater, at least three of those frequencies are 26 decibels or greater, or the Maryland CNC score is below 94 percent. A service-connected hearing loss can still be rated 0 percent.",
+          "Separately, impaired hearing counts as a disability for VA only when at least one of these is true: a threshold at 500, 1000, 2000, 3000 or 4000 Hertz is 40 decibels or greater; thresholds for at least three of those frequencies are 26 decibels or greater; or the Maryland CNC score is below 94 percent. A service-connected hearing loss can still be rated 0 percent.",
         ],
         links: [
           CFR("4.85", "evaluation of hearing impairment, with Tables VI and VII"),
@@ -172,7 +172,7 @@ const CONDITIONS = [
     dbq: "Hearing Loss and Tinnitus is not a public-use DBQ",
   }),
   condition({
-    slug: "migraine",
+    slug: "migraines",
     name: "Migraine",
     title: "Migraine VA Rating (0, 10, 30, 50%) | ESBE",
     h1: "Migraine VA rating",
@@ -302,7 +302,7 @@ const CONDITIONS = [
     dbq: "Intestinal Conditions",
   }),
   condition({
-    slug: "sinusitis-rhinitis",
+    slug: "sinusitis",
     name: "Sinusitis and rhinitis",
     title: "Sinusitis and Rhinitis VA Rating | ESBE",
     h1: "Sinusitis and rhinitis VA ratings",
@@ -335,11 +335,11 @@ const CONDITIONS = [
     dbq: "Sinusitis, Rhinitis and Other Conditions of the Nose, Throat, Larynx and Pharynx",
   }),
 ];
-CONDITIONS.find((p) => p.path === "/va-rating/sinusitis-rhinitis").sections
+CONDITIONS.find((p) => p.path === "/conditions/sinusitis").sections
   .find((s) => s.id === "service-connection").links.push(CFR("3.320", "fine particulate matter presumption"));
-CONDITIONS.find((p) => p.path === "/va-rating/ibs").sections
+CONDITIONS.find((p) => p.path === "/conditions/ibs").sections
   .find((s) => s.id === "service-connection").links.push(CFR("3.317", "Persian Gulf veterans"));
-CONDITIONS.find((p) => p.path === "/va-rating/hypertension").sections
+CONDITIONS.find((p) => p.path === "/conditions/hypertension").sections
   .find((s) => s.id === "service-connection").links.push(
     L("VA.gov: Agent Orange exposure and compensation", va("disability/eligibility/hazardous-materials-exposure/agent-orange/")),
     CFR("3.309", "diseases with presumptive service connection"),
@@ -462,7 +462,7 @@ const TDIU = {
         "Two or more, with at least one rated 40 percent or more and a combined rating of 70 percent or more.",
       ],
       after: [
-        "For the 60 percent or 40 percent test, some groups count as one disability: both arms or both legs including the bilateral factor, disabilities from a common cause or single accident, disabilities of one body system, multiple injuries incurred in action, and multiple disabilities incurred as a prisoner of war.",
+        "For the 60 percent or 40 percent test, some groups count as one disability: disabilities of one or both arms, or of one or both legs, including the bilateral factor, disabilities from a common cause or single accident, disabilities of one body system, multiple injuries incurred in action, and multiple disabilities incurred as a prisoner of war.",
         "Veterans who are unemployable but do not meet these percentages are to be referred for extra-schedular consideration under 38 CFR 4.16(b). Meeting a threshold does not by itself grant TDIU.",
       ],
       links: [CFR("4.16", "total ratings based on unemployability"), L("Check your combined rating", `${SITE_URL}/va-disability-calculator`)],
@@ -517,7 +517,7 @@ const PACT = {
       paragraphs: ["Cancers VA lists as presumptive:"],
       bullets: ["Brain cancer", "Gastrointestinal cancer of any type", "Genitourinary cancer", "Glioblastoma", "Head cancer of any type", "Hematologic and lymphatic cancers", "Kidney cancer", "Lymphoma of any type", "Melanoma", "Neck cancer of any type", "Pancreatic cancer", "Reproductive cancer of any type", "Respiratory cancer of any type"],
       after: ["Illnesses VA lists as presumptive: asthma diagnosed after service, chronic bronchitis, chronic obstructive pulmonary disease (COPD), chronic rhinitis, chronic sinusitis, constrictive or obliterative bronchiolitis, emphysema, granulomatous disease, interstitial lung disease, pleuritis, pulmonary fibrosis and sarcoidosis.", `List read from VA.gov on ${READ}. It includes additions VA made in January 2025.`],
-      links: [L("VA.gov: burn pits and environmental hazards", HAZARDS_URL), L("VA.gov: the PACT Act and your benefits", va("resources/the-pact-act-and-your-va-benefits/")), L("Sinusitis and rhinitis rating criteria", `${SITE_URL}/va-rating/sinusitis-rhinitis`)],
+      links: [L("VA.gov: burn pits and environmental hazards", HAZARDS_URL), L("VA.gov: the PACT Act and your benefits", va("resources/the-pact-act-and-your-va-benefits/")), L("Sinusitis and rhinitis rating criteria", `${SITE_URL}/conditions/sinusitis`)],
     },
     {
       id: "locations",
@@ -547,7 +547,7 @@ const PACT = {
         "Johnston Atoll or a ship that called there, January 1, 1972 through September 30, 1977",
       ],
       after: ["These are additions, not the full list of Agent Orange locations or conditions. The PACT Act also added radiation response efforts at Enewetak Atoll, Palomares and Thule."],
-      links: [L("VA.gov: Agent Orange exposure and compensation", va("disability/eligibility/hazardous-materials-exposure/agent-orange/")), L("VA.gov: the PACT Act and your benefits", va("resources/the-pact-act-and-your-va-benefits/")), L("Hypertension rating criteria", `${SITE_URL}/va-rating/hypertension`)],
+      links: [L("VA.gov: Agent Orange exposure and compensation", va("disability/eligibility/hazardous-materials-exposure/agent-orange/")), L("VA.gov: the PACT Act and your benefits", va("resources/the-pact-act-and-your-va-benefits/")), L("Hypertension rating criteria", `${SITE_URL}/conditions/hypertension`)],
     },
     {
       id: "what-to-file",
@@ -604,13 +604,13 @@ const DBQ = {
         caption: "Selected public DBQs and the matching guide here",
         head: ["Condition", "DBQ name", "Guide"],
         rows: [
-          ["Sleep apnea", "Sleep Apnea", "/va-rating/sleep-apnea"],
-          ["Migraine", "Headaches (including Migraines)", "/va-rating/migraine"],
-          ["GERD", "Esophageal Disorders", "/va-rating/gerd"],
-          ["High blood pressure", "Hypertension", "/va-rating/hypertension"],
-          ["IBS", "Intestinal Conditions", "/va-rating/ibs"],
-          ["Sinusitis, rhinitis", "Sinusitis, Rhinitis and Other Conditions of the Nose, Throat, Larynx and Pharynx", "/va-rating/sinusitis-rhinitis"],
-          ["Mental health, PTSD review", "Mental Disorders; PTSD Review", "/va-rating/ptsd"],
+          ["Sleep apnea", "Sleep Apnea", "/conditions/sleep-apnea"],
+          ["Migraine", "Headaches (including Migraines)", "/conditions/migraines"],
+          ["GERD", "Esophageal Disorders", "/conditions/gerd"],
+          ["High blood pressure", "Hypertension", "/conditions/hypertension"],
+          ["IBS", "Intestinal Conditions", "/conditions/ibs"],
+          ["Sinusitis, rhinitis", "Sinusitis, Rhinitis and Other Conditions of the Nose, Throat, Larynx and Pharynx", "/conditions/sinusitis"],
+          ["Mental health, PTSD review", "Mental Disorders; PTSD Review", "/conditions/ptsd"],
           ["Back and neck", "Back (Thoracolumbar Spine); Neck (Cervical Spine)", ""],
           ["Knee", "Knee and Lower Leg", ""],
         ],

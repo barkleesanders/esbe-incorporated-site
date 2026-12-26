@@ -81,9 +81,9 @@ test("handler: .md, /api/md, catalog, llms, ai.txt, robots, 404s", async () => {
   assert.deepEqual(
     catJson.routes.map((r) => r.path).sort(),
     ["/", "/about", "/community", "/contact", "/donate", "/nexus-letter", "/privacy", "/programs", "/terms", "/va-claim-guide",
-     "/va-guides", "/va-disability-calculator", "/va-rating/sleep-apnea", "/va-rating/tinnitus-hearing-loss",
-     "/va-rating/migraine", "/va-rating/ptsd", "/va-rating/gerd", "/va-rating/hypertension", "/va-rating/ibs",
-     "/va-rating/sinusitis-rhinitis", "/tdiu", "/pact-act", "/dbq-guide"].sort()
+     "/va-guides", "/va-disability-calculator", "/conditions/sleep-apnea", "/conditions/tinnitus",
+     "/conditions/migraines", "/conditions/ptsd", "/conditions/gerd", "/conditions/hypertension", "/conditions/ibs",
+     "/conditions/sinusitis", "/tdiu", "/pact-act", "/dbq-guide"].sort()
   );
 
   const missing = get("/does-not-exist.md");

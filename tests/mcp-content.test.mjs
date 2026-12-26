@@ -41,9 +41,9 @@ test("shape: generated module carries SITE identity fields and all pages", async
   assert.deepEqual(
     gen.PAGES.map((p) => p.path),
     ["/", "/donate", "/community", "/va-claim-guide", "/nexus-letter", "/privacy", "/terms", "/about", "/programs", "/contact",
-      "/va-guides", "/va-disability-calculator", "/va-rating/sleep-apnea", "/va-rating/tinnitus-hearing-loss",
-      "/va-rating/migraine", "/va-rating/ptsd", "/va-rating/gerd", "/va-rating/hypertension", "/va-rating/ibs",
-      "/va-rating/sinusitis-rhinitis", "/tdiu", "/pact-act", "/dbq-guide"]
+      "/va-guides", "/va-disability-calculator", "/conditions/sleep-apnea", "/conditions/tinnitus",
+      "/conditions/migraines", "/conditions/ptsd", "/conditions/gerd", "/conditions/hypertension", "/conditions/ibs",
+      "/conditions/sinusitis", "/tdiu", "/pact-act", "/dbq-guide"]
   );
   const headings = Object.fromEntries(
     gen.PAGES.map((p) => [p.path, p.sections.map((s) => s.heading)])
