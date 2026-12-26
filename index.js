@@ -1,3 +1,4 @@
+import { GUIDE_PAGES, renderGuideHtml } from "./guides.js";
 var __defProp = Object.defineProperty;
 var __name = (target, value) => __defProp(target, "name", { value, configurable: true });
 
@@ -2860,10 +2861,16 @@ function renderPage(page) {
   for (const s of page.sections) {
     out.push(`## ${s.heading}`, "");
     for (const p of s.paragraphs || []) out.push(p, "");
+    for (const t of [s.table, ...(s.moreTables || [])].filter(Boolean)) {
+      out.push(`**${t.caption}**`, "", `| ${t.head.map(esc).join(" | ")} |`, `| ${t.head.map(() => "---").join(" | ")} |`);
+      for (const r of t.rows) out.push(`| ${r.map(esc).join(" | ")} |`);
+      out.push("");
+    }
     if (s.bullets?.length) {
       for (const b of s.bullets) out.push(`- ${b}`);
       out.push("");
     }
+    for (const p of s.after || []) out.push(p, "");
     if (s.facts?.length) {
       out.push("| | |", "| --- | --- |");
       for (const [k, v] of s.facts) out.push(`| ${esc(k)} | ${esc(v)} |`);
@@ -2882,6 +2889,7 @@ function renderPage(page) {
   return out.join("\n");
 }
 __name(renderPage, "renderPage");
+PAGES.push(...GUIDE_PAGES);
 var registry = new Map(PAGES.map((p) => [p.path, p]));
 function listMarkdownRoutes() {
   return PAGES.map((p) => ({
@@ -3039,7 +3047,7 @@ function buildAiTxt(now = /* @__PURE__ */ new Date()) {
     `cite as: ${SITE.name} + the canonical HTML URL of the page used`,
     "",
     "[scope]",
-    `included: /, /donate, /community, /va-claim-guide, /nexus-letter, /privacy, /terms, and their .md versions, /llms.txt, /llms-full.txt, /mcp, /.well-known/mcp.json`,
+    `included: /, /donate, /community, /va-claim-guide, /nexus-letter, /privacy, /terms, and their .md versions, /va-guides and the guide pages it lists, /llms.txt, /llms-full.txt, /mcp, /.well-known/mcp.json`,
     "excluded: /api/ (machine endpoints; the markdown catalog at /api/md/_catalog is linked from /llms.txt for direct agent requests)",
     "note: this site has no admin, dashboard or auth pages",
     "",
@@ -3188,7 +3196,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="#transparency">Transparency</a><a href="/contact">Contact</a>
+        <a href="#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/va-guides">VA guides</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="#transparency">Transparency</a><a href="/contact">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">\u2197</span></a>
     </header>
@@ -3313,7 +3321,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/community">Community</a><a href="/donate" aria-current="page">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
+        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/va-guides">VA guides</a><a href="/community">Community</a><a href="/donate" aria-current="page">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">\u2197</span></a>
     </header>
@@ -3414,7 +3422,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
+        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/va-guides">VA guides</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">↗</span></a>
     </header>
@@ -3485,7 +3493,7 @@ app.get(
             <p class="program-assurance">No cost to veterans \xB7 501(c)(3) nonprofit, EIN 87-1218291 \xB7 Not affiliated with the U.S. Department of Veterans Affairs</p>
           </article>
         </div>
-        <div class="project-row"><p>Related guidance</p><a href="/nexus-letter"><span>Nexus letters explained</span><span aria-hidden="true">\u2197</span></a><a href="/"><span>ESBE Incorporated home</span><span aria-hidden="true">\u2197</span></a></div>
+        <div class="project-row"><p>Related guidance</p><a href="/va-disability-calculator"><span>VA disability calculator</span><span aria-hidden="true">\u2197</span></a><a href="/va-guides"><span>VA rating guides</span><span aria-hidden="true">\u2197</span></a><a href="/nexus-letter"><span>Nexus letters explained</span><span aria-hidden="true">\u2197</span></a><a href="/"><span>ESBE Incorporated home</span><span aria-hidden="true">\u2197</span></a></div>
       </section>
 
       <section class="transparency" aria-labelledby="guide-transparency-title">
@@ -3550,7 +3558,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
+        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/va-guides">VA guides</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">↗</span></a>
     </header>
@@ -3609,7 +3617,7 @@ app.get(
             <p class="program-assurance">No cost to veterans \xB7 501(c)(3) nonprofit, EIN 87-1218291 \xB7 Not affiliated with the U.S. Department of Veterans Affairs</p>
           </article>
         </div>
-        <div class="project-row"><p>Related guidance</p><a href="/va-claim-guide"><span>How to file a VA disability claim</span><span aria-hidden="true">\u2197</span></a><a href="/"><span>ESBE Incorporated home</span><span aria-hidden="true">\u2197</span></a></div>
+        <div class="project-row"><p>Related guidance</p><a href="/va-disability-calculator"><span>VA disability calculator</span><span aria-hidden="true">\u2197</span></a><a href="/va-guides"><span>VA rating guides</span><span aria-hidden="true">\u2197</span></a><a href="/va-claim-guide"><span>How to file a VA disability claim</span><span aria-hidden="true">\u2197</span></a><a href="/"><span>ESBE Incorporated home</span><span aria-hidden="true">\u2197</span></a></div>
       </section>
 
       <section class="transparency" aria-labelledby="nexus-transparency-title">
@@ -3674,7 +3682,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="/#mission">Mission</a><a href="/about" aria-current="page">About</a><a href="/programs">Programs</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
+        <a href="/#mission">Mission</a><a href="/about" aria-current="page">About</a><a href="/programs">Programs</a><a href="/va-guides">VA guides</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">↗</span></a>
     </header>
@@ -3781,7 +3789,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs" aria-current="page">Programs</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
+        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs" aria-current="page">Programs</a><a href="/va-guides">VA guides</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">↗</span></a>
     </header>
@@ -3899,7 +3907,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact" aria-current="page">Contact</a>
+        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/va-guides">VA guides</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact" aria-current="page">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">↗</span></a>
     </header>
@@ -3984,7 +3992,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/community" aria-current="page">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
+        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/va-guides">VA guides</a><a href="/community" aria-current="page">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">↗</span></a>
     </header>
@@ -4085,7 +4093,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
+        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/va-guides">VA guides</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">\u2197</span></a>
     </header>
@@ -4161,7 +4169,7 @@ app.get(
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="ESBE Incorporated home">ESBE <span>INC.</span></a>
       <nav aria-label="Primary navigation">
-        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
+        <a href="/#mission">Mission</a><a href="/about">About</a><a href="/programs">Programs</a><a href="/va-guides">VA guides</a><a href="/community">Community</a><a href="/donate">Donate</a><a href="/#transparency">Transparency</a><a href="/contact">Contact</a>
       </nav>
       <a class="header-cta" data-carry-params href="https://aivaclaims.com/sign-up?utm_source=esbeincorporated.org&amp;utm_medium=nonprofit_site&amp;utm_campaign=header_cta">AIVA Claims — free help for veterans <span aria-hidden="true">\u2197</span></a>
     </header>
@@ -4311,6 +4319,7 @@ app.post("/api/webmcp-beacon", async (c) => {
   }
   return c.body(null, 204);
 });
+for (const page of GUIDE_PAGES) app.get(page.path, (c) => c.html(renderGuideHtml(page)));
 app.get("*", (c) => c.env.ASSETS.fetch(c.req.raw));
 var wide_app = app;
 function emitWideEvent(req, status, start, errorName) {

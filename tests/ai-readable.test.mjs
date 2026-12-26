@@ -80,7 +80,10 @@ test("handler: .md, /api/md, catalog, llms, ai.txt, robots, 404s", async () => {
   const catJson = await cat.json();
   assert.deepEqual(
     catJson.routes.map((r) => r.path).sort(),
-    ["/", "/about", "/community", "/contact", "/donate", "/nexus-letter", "/privacy", "/programs", "/terms", "/va-claim-guide"]
+    ["/", "/about", "/community", "/contact", "/donate", "/nexus-letter", "/privacy", "/programs", "/terms", "/va-claim-guide",
+     "/va-guides", "/va-disability-calculator", "/conditions/sleep-apnea", "/conditions/tinnitus",
+     "/conditions/migraines", "/conditions/ptsd", "/conditions/gerd", "/conditions/hypertension", "/conditions/ibs",
+     "/conditions/sinusitis", "/tdiu", "/pact-act", "/dbq-guide"].sort()
   );
 
   const missing = get("/does-not-exist.md");

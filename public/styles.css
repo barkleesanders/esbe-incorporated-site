@@ -536,3 +536,49 @@ footer > div:last-child {
     gap: var(--space-lg);
   }
 }
+
+/* Guide pages and calculator */
+.breadcrumb { padding: var(--space-md) var(--space-xl) 0; }
+.breadcrumb ol { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin: 0; padding: 0; font: 400 0.75rem var(--font-mono); color: var(--color-muted); }
+.breadcrumb li + li::before { content: "/"; margin-right: 0.5rem; }
+.guide-hero { padding: clamp(2.5rem, 6vw, 5rem) var(--space-xl) var(--space-xl); }
+.guide-hero h1 { font: 500 clamp(2.5rem, 6vw, 5rem) / 0.95 var(--font-display); letter-spacing: -0.045em; margin: 0; max-width: 62rem; }
+.guide-hero .lede { font-size: 1.22rem; max-width: 46rem; margin: var(--space-lg) 0 0; }
+.guide-hero .hero-note { margin-top: var(--space-lg); max-width: 46rem; }
+.guide-section { display: grid; grid-template-columns: 0.22fr 1fr; gap: var(--space-xl); padding: var(--space-xl); border-top: 1px solid var(--color-line); }
+.guide-section h2 { font: 500 clamp(2rem, 4vw, 3.2rem) / 1 var(--font-display); letter-spacing: -0.035em; margin: 0 0 var(--space-md); }
+.guide-body { min-width: 0; max-width: 56rem; font-size: 1.1rem; }
+.guide-body li { margin-bottom: var(--space-xs); }
+.guide-links { display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; list-style: none; padding: 0; margin: var(--space-md) 0 0; font: 500 0.8rem / 1.5 var(--font-mono); }
+.guide-links a { display: inline-block; padding: 0.6rem 0; }
+.table-scroll { overflow-x: auto; margin: var(--space-md) 0; }
+.data-table { border-collapse: collapse; width: 100%; font-size: 1rem; }
+.data-table caption { text-align: left; font: 500 0.74rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-muted); padding-bottom: var(--space-xs); }
+.data-table th, .data-table td { border-bottom: 1px solid var(--color-line); padding: 0.6rem 0.75rem 0.6rem 0; text-align: left; vertical-align: top; }
+.data-table th { font: 500 0.75rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.calc { border: 1px solid var(--color-ink); padding: var(--space-lg); margin-bottom: var(--space-lg); }
+.calc fieldset { border: 0; padding: 0; margin: 0 0 var(--space-lg); min-width: 0; }
+.calc legend { font: 500 0.78rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-sm); padding: 0; }
+.calc ul { list-style: none; padding: 0; margin: 0; }
+.calc-row { display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: end; }
+.calc label { display: flex; flex-direction: column; gap: 0.25rem; font: 500 0.75rem var(--font-mono); }
+.calc label.calc-check { flex-direction: row; align-items: center; gap: var(--space-xs); min-height: 44px; }
+.calc select, .calc input[type="number"] { font: 400 16px var(--font-mono); min-height: 44px; padding: 0.4rem 0.5rem; background: var(--color-paper); color: var(--color-ink); border: 1px solid var(--color-ink); border-radius: 0; }
+.calc input[type="checkbox"] { width: 1.25rem; height: 1.25rem; }
+.calc button { font: 500 0.76rem var(--font-mono); text-transform: uppercase; min-height: 44px; min-width: 44px; padding: 0.5rem 0.9rem; background: transparent; color: var(--color-ink); border: 1px solid var(--color-ink); cursor: pointer; }
+.calc button:disabled { opacity: 0.4; cursor: default; }
+.calc :focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.calc-result { border-top: 1px solid var(--color-ink); padding-top: var(--space-md); }
+.calc-total { font: 500 clamp(1.8rem, 4vw, 2.8rem) / 1.1 var(--font-display); margin: 0; }
+.calc-pay { font-size: 1.35rem; margin: var(--space-xs) 0; }
+.calc-steps, .calc-note { font: 400 0.85rem / 1.6 var(--font-mono); color: var(--color-muted); }
+.guide-cta { background: var(--color-ink); color: var(--color-paper); padding: clamp(3rem, 6vw, 5rem) var(--space-xl); }
+.guide-cta h2 { font: 500 clamp(2rem, 4vw, 3.2rem) / 1 var(--font-display); margin: 0; }
+.guide-cta p { max-width: 42rem; font-size: 1.1rem; }
+@media (max-width: 760px) {
+  .breadcrumb, .guide-hero, .guide-section, .guide-cta { padding-left: var(--space-md); padding-right: var(--space-md); }
+  .guide-section { display: block; }
+  .calc { padding: var(--space-sm); }
+  .data-table { font-size: 0.95rem; }
+}
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

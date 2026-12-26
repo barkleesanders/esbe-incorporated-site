@@ -41,8 +41,20 @@ export interface ContentLink {
   url: string;
 }
 
+export interface PageTable {
+  caption: string;
+  head: string[];
+  rows: string[][];
+}
+
 export interface PageSection {
   heading: string;
+  id?: string;
+  eyebrow?: string;
+  after?: string[];
+  widget?: boolean;
+  table?: PageTable;
+  moreTables?: PageTable[];
   paragraphs?: string[];
   bullets?: string[];
   facts?: [string, string][];
@@ -57,6 +69,9 @@ export interface PageEntry {
   description: string;
   aiSummary: string;
   lastUpdated: string;
+  crumb?: string;
+  eyebrow?: string;
+  calculator?: boolean;
   sections: PageSection[];
   related: ContentLink[];
 }
