@@ -2163,7 +2163,7 @@ app.use("*", async (c, next) => {
   await next();
   c.header(
     "Content-Security-Policy",
-    "default-src 'self'; base-uri 'self'; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.google.com https://stats.g.doubleclick.net https://googleads.g.doubleclick.net https://www.googleadservices.com; font-src 'self' https://fonts.gstatic.com; frame-ancestors 'none'; img-src 'self' data: https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.google.com https://stats.g.doubleclick.net https://www.googletagmanager.com https://googleads.g.doubleclick.net https://www.googleadservices.com; object-src 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; upgrade-insecure-requests",
+    "default-src 'self'; base-uri 'self'; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.google.com https://stats.g.doubleclick.net https://googleads.g.doubleclick.net https://www.googleadservices.com https://pagead2.googlesyndication.com https://ad.doubleclick.net https://www.googletagmanager.com; font-src 'self' https://fonts.gstatic.com; frame-ancestors 'none'; img-src 'self' data: https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.google.com https://stats.g.doubleclick.net https://www.googletagmanager.com https://googleads.g.doubleclick.net https://www.googleadservices.com https://pagead2.googlesyndication.com; frame-src https://www.googletagmanager.com; object-src 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; upgrade-insecure-requests",
     { append: true }
   );
   c.header("Referrer-Policy", "strict-origin-when-cross-origin");
@@ -2564,7 +2564,7 @@ var PAGES = [
     h1: "Privacy Policy",
     description: "Privacy policy for esbeincorporated.org and its public read-only MCP server: what is collected (standard request logs, Google Analytics), what is not (accounts, payment data), and who processes it.",
     aiSummary: "Privacy policy for esbeincorporated.org and its public read-only MCP server: what is collected (standard request logs, Google Analytics), what is not (accounts, payment data), and who processes it.",
-    lastUpdated: "2026-10-30",
+    lastUpdated: "2026-12-25",
     sections: [
       {
         heading: "What this site is",
@@ -2578,7 +2578,7 @@ var PAGES = [
         paragraphs: [
           "This site has no user accounts and no sign-up forms. Donations are made on Every.org, not on this site, and AIVA Claims accounts are created on aivaclaims.com under that site's own privacy policy.",
           "Like every website, this site receives standard technical request data - IP address, browser user agent, the page or tool requested, and a timestamp - in server logs operated by Cloudflare, the hosting and security provider. Those logs are used for security, rate limiting, and operations.",
-          "This site uses Google Analytics and Google advertising measurement tags, which may set cookies and collect usage data as described in Google's privacy policy. This data is used in aggregate to understand traffic and measure outreach. ESBE Incorporated does not sell personal information and does not share it with data brokers."
+          "This site uses Google Analytics and Google advertising measurement tags, which may set cookies and collect usage data as described in Google's privacy policy. This data is used in aggregate to understand traffic and measure outreach. When you select an AIVA Claims sign-up link or a donation link, these tags report that selection to Google so we can count whether our ads and outreach lead to those actions (conversion measurement). We have turned off ad personalization signals in these tags and do not use them for remarketing. ESBE Incorporated does not sell personal information and does not share it with data brokers."
         ]
       },
       {
@@ -3153,6 +3153,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>
@@ -3277,6 +3278,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>
@@ -3377,6 +3379,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>
@@ -3512,6 +3515,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>
@@ -3635,6 +3639,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>
@@ -3741,6 +3746,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>
@@ -3858,6 +3864,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>
@@ -3942,6 +3949,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>
@@ -4043,6 +4051,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>
@@ -4087,13 +4096,13 @@ app.get(
           <h1 id="privacy-title">Privacy Policy.</h1>
           <div class="hero-copy">
             <p>Privacy policy for esbeincorporated.org and its public read-only MCP server: what is collected (standard request logs, Google Analytics), what is not (accounts, payment data), and who processes it.</p>
-            <p>Last updated: October 30, 2026.</p>
+            <p>Last updated: December 25, 2026.</p>
           </div>
         </div>
         <div class="hero-rule" aria-hidden="true"></div>
       </section>
       <section class="statement" aria-labelledby="privacy-s1"><div><p class="section-mark">01</p></div><div><h2 id="privacy-s1">What this site is</h2><p>esbeincorporated.org is the website of ESBE Incorporated, a 501(c)(3) nonprofit organization (EIN 87-1218291). It publishes information about the organization, its programs - including AIVA Claims, its charitable program for veterans - its community work, and how to donate.</p><p>The site also runs a public, read-only Model Context Protocol (MCP) server at /mcp that re-publishes the same public content to AI assistants.</p></div></section>
-      <section class="statement" aria-labelledby="privacy-s2"><div><p class="section-mark">02</p></div><div><h2 id="privacy-s2">Information collected</h2><p>This site has no user accounts and no sign-up forms. Donations are made on Every.org, not on this site, and AIVA Claims accounts are created on aivaclaims.com under that site's own privacy policy.</p><p>Like every website, this site receives standard technical request data - IP address, browser user agent, the page or tool requested, and a timestamp - in server logs operated by Cloudflare, the hosting and security provider. Those logs are used for security, rate limiting, and operations.</p><p>This site uses Google Analytics and Google advertising measurement tags, which may set cookies and collect usage data as described in Google's privacy policy. This data is used in aggregate to understand traffic and measure outreach. ESBE Incorporated does not sell personal information and does not share it with data brokers.</p></div></section>
+      <section class="statement" aria-labelledby="privacy-s2"><div><p class="section-mark">02</p></div><div><h2 id="privacy-s2">Information collected</h2><p>This site has no user accounts and no sign-up forms. Donations are made on Every.org, not on this site, and AIVA Claims accounts are created on aivaclaims.com under that site's own privacy policy.</p><p>Like every website, this site receives standard technical request data - IP address, browser user agent, the page or tool requested, and a timestamp - in server logs operated by Cloudflare, the hosting and security provider. Those logs are used for security, rate limiting, and operations.</p><p>This site uses Google Analytics and Google advertising measurement tags, which may set cookies and collect usage data as described in Google's privacy policy. This data is used in aggregate to understand traffic and measure outreach. When you select an AIVA Claims sign-up link or a donation link, these tags report that selection to Google so we can count whether our ads and outreach lead to those actions (conversion measurement). We have turned off ad personalization signals in these tags and do not use them for remarketing. ESBE Incorporated does not sell personal information and does not share it with data brokers.</p></div></section>
       <section class="statement" aria-labelledby="privacy-s3"><div><p class="section-mark">03</p></div><div><h2 id="privacy-s3">The MCP server</h2><p>The MCP server at /mcp requires no authentication and every tool is read-only: tools return only content already published on this site or in the server's discovery document. Tool requests are logged with the same technical data as page requests, for rate limiting and abuse prevention.</p><p>Do not send personal or sensitive information in tool arguments. The tools neither need it nor use it.</p></div></section>
       <section class="statement" aria-labelledby="privacy-s4"><div><p class="section-mark">04</p></div><div><h2 id="privacy-s4">Who processes data</h2><p>Cloudflare provides hosting, DNS, and security. Google provides analytics and advertising measurement. Every.org processes donations under its own privacy policy. Each provider's handling of data is governed by its own policy.</p></div></section>
       <section class="statement" aria-labelledby="privacy-s5"><div><p class="section-mark">05</p></div><div><h2 id="privacy-s5">Contact and changes</h2><p>Questions about this policy: help@esbeincorporated.org or (802) 715-3723. If this policy changes, the updated version will be posted at this URL with a new Last updated date.</p></div></section>
@@ -4118,6 +4127,7 @@ app.get(
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('set', 'allow_ad_personalization_signals', false);
       gtag('config', 'G-YLVSKGE4LT');
       gtag('config', 'AW-18515418870');
     <\/script>

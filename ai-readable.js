@@ -404,7 +404,7 @@ export const PAGES = [
     h1: "Privacy Policy",
     description: "Privacy policy for esbeincorporated.org and its public read-only MCP server: what is collected (standard request logs, Google Analytics), what is not (accounts, payment data), and who processes it.",
     aiSummary: "Privacy policy for esbeincorporated.org and its public read-only MCP server: what is collected (standard request logs, Google Analytics), what is not (accounts, payment data), and who processes it.",
-    lastUpdated: "2026-10-30",
+    lastUpdated: "2026-12-25",
     sections: [
       {
         heading: "What this site is",
@@ -418,7 +418,7 @@ export const PAGES = [
         paragraphs: [
           "This site has no user accounts and no sign-up forms. Donations are made on Every.org, not on this site, and AIVA Claims accounts are created on aivaclaims.com under that site's own privacy policy.",
           "Like every website, this site receives standard technical request data - IP address, browser user agent, the page or tool requested, and a timestamp - in server logs operated by Cloudflare, the hosting and security provider. Those logs are used for security, rate limiting, and operations.",
-          "This site uses Google Analytics and Google advertising measurement tags, which may set cookies and collect usage data as described in Google's privacy policy. This data is used in aggregate to understand traffic and measure outreach. ESBE Incorporated does not sell personal information and does not share it with data brokers."
+          "This site uses Google Analytics and Google advertising measurement tags, which may set cookies and collect usage data as described in Google's privacy policy. This data is used in aggregate to understand traffic and measure outreach. When you select an AIVA Claims sign-up link or a donation link, these tags report that selection to Google so we can count whether our ads and outreach lead to those actions (conversion measurement). We have turned off ad personalization signals in these tags and do not use them for remarketing. ESBE Incorporated does not sell personal information and does not share it with data brokers."
         ]
       },
       {
