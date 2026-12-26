@@ -6,7 +6,7 @@
 // render, never a parallel copy. See WEBMCP.md.
 window.WEBMCP_BEACON_URL = "/api/webmcp-beacon";
 
-var ESBE_PAGES = ["/", "/donate", "/community", "/va-claim-guide", "/nexus-letter", "/privacy", "/terms", "/about", "/programs", "/contact"];
+var ESBE_PAGES = ["/", "/donate", "/community", "/va-claim-guide", "/nexus-letter", "/privacy", "/terms", "/about", "/programs", "/contact", "/va-guides", "/va-disability-calculator", "/va-rating/sleep-apnea", "/va-rating/tinnitus-hearing-loss", "/va-rating/migraine", "/va-rating/ptsd", "/va-rating/gerd", "/va-rating/hypertension", "/va-rating/ibs", "/va-rating/sinusitis-rhinitis", "/tdiu", "/pact-act", "/dbq-guide"];
 
 function esbeTextResult(text) {
   return { content: [{ type: "text", text: text }] };

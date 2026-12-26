@@ -5,6 +5,8 @@
 // AI-READABLE markers; it is also importable standalone for tests.
 // Keep robots.txt, llms.txt and ai.txt in sync — all three are generated here.
 
+import { GUIDE_PAGES } from "./guides.js";
+
 const DETERMINATION_LETTER =
   typeof determinationLetter !== "undefined"
     ? determinationLetter
@@ -709,10 +711,16 @@ export function renderPage(page) {
   for (const s of page.sections) {
     out.push(`## ${s.heading}`, "");
     for (const p of s.paragraphs || []) out.push(p, "");
+    for (const t of [s.table, ...(s.moreTables || [])].filter(Boolean)) {
+      out.push(`**${t.caption}**`, "", `| ${t.head.map(esc).join(" | ")} |`, `| ${t.head.map(() => "---").join(" | ")} |`);
+      for (const r of t.rows) out.push(`| ${r.map(esc).join(" | ")} |`);
+      out.push("");
+    }
     if (s.bullets?.length) {
       for (const b of s.bullets) out.push(`- ${b}`);
       out.push("");
     }
+    for (const p of s.after || []) out.push(p, "");
     if (s.facts?.length) {
       out.push("| | |", "| --- | --- |");
       for (const [k, v] of s.facts) out.push(`| ${esc(k)} | ${esc(v)} |`);
@@ -732,6 +740,7 @@ export function renderPage(page) {
 }
 
 // ---- registry (spec §1/§7): one step to add a page = add a PAGES entry ----
+PAGES.push(...GUIDE_PAGES);
 export const registry = new Map(PAGES.map((p) => [p.path, p]));
 export function listMarkdownRoutes() {
   return PAGES.map((p) => ({
@@ -887,7 +896,7 @@ export function buildAiTxt(now = new Date()) {
     `cite as: ${SITE.name} + the canonical HTML URL of the page used`,
     "",
     "[scope]",
-    `included: /, /donate, /community, and their .md versions, /llms.txt, /llms-full.txt, /mcp, /.well-known/mcp.json`,
+    `included: /, /donate, /community, and their .md versions, /va-guides and the guide pages it lists, /llms.txt, /llms-full.txt, /mcp, /.well-known/mcp.json`,
     "excluded: /api/ (machine endpoints; the markdown catalog at /api/md/_catalog is linked from /llms.txt for direct agent requests)",
     "note: this site has no admin, dashboard or auth pages",
     "",
