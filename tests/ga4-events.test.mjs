@@ -19,8 +19,9 @@ test("every page template carries the GA4 tag (all ten pages)", () => {
 });
 
 test("ads.js fires both Ads conversion events with exact GA4 names", () => {
-  assert.match(ads, /gtag\('event', 'aiva_signup_click'/);
-  assert.match(ads, /gtag\('event', 'donate_click'/);
+  assert.match(ads, /gaEvent = 'aiva_signup_click'/);
+  assert.match(ads, /gaEvent = 'donate_click'/);
+  assert.match(ads, /gtag\('event', gaEvent, params\)/);
   assert.match(ads, /aivaclaims\.com' && url\.pathname\.startsWith\('\/sign-up'\)/);
   assert.match(ads, /url\.pathname === '\/donate'/);
 });
@@ -43,4 +44,28 @@ test("CSP allows the hosts gtag.js actually collects to", () => {
   const csp = bundle.match(/connect-src ([^;]+);/)?.[1] ?? "";
   for (const h of ["https://www.google-analytics.com", "https://region1.google-analytics.com", "https://analytics.google.com", "https://www.google.com", "https://stats.g.doubleclick.net"])
     assert.ok(csp.includes(h), `connect-src missing ${h}`);
+});
+
+test("CSP allows the Google Ads conversion hosts and no remarketing script", () => {
+  // Host list: Google tag CSP guide, "Google Ads" section (2026-12-08),
+  // limited to what a headless Chromium run observed or the guide requires
+  // for conversion measurement. Ad personalization is off, so the
+  // remarketing script host stays out of script-src.
+  const csp = bundle.match(/"(default-src 'self';[^"]+)"/)?.[1] ?? "";
+  const dir = (name) =>
+    csp.split(";").map((d) => d.trim().split(/\s+/)).find((d) => d[0] === name) ?? [];
+  const need = {
+    "script-src": ["www.googletagmanager.com", "www.googleadservices.com", "www.google.com"],
+    "img-src": ["www.googleadservices.com", "www.google.com", "googleads.g.doubleclick.net", "pagead2.googlesyndication.com"],
+    "connect-src": ["www.googletagmanager.com", "www.googleadservices.com", "www.google.com", "googleads.g.doubleclick.net", "pagead2.googlesyndication.com", "ad.doubleclick.net"],
+    "frame-src": ["www.googletagmanager.com"],
+  };
+  for (const [name, hosts] of Object.entries(need))
+    for (const h of hosts) assert.ok(dir(name).includes(`https://${h}`), `${name} missing ${h}`);
+  assert.ok(!dir("script-src").includes("https://googleads.g.doubleclick.net"));
+});
+
+test("every page turns ad personalization signals off before any config", () => {
+  const re = /gtag\('js', new Date\(\)\);\s*gtag\('set', 'allow_ad_personalization_signals', false\);\s*gtag\('config'/g;
+  assert.equal((bundle.match(re) || []).length, 10);
 });
